@@ -20,7 +20,7 @@ export const families: Family[] = [
     name: 'Ceiling dehumidifiers',
     singular: 'ceiling dehumidifier',
     short: 'Hidden above the false ceiling, ducted to one or more rooms.',
-    title: 'Ceiling dehumidifier Singapore: concealed units for condos and landed homes',
+    title: 'Ceiling dehumidifier Singapore: concealed home units',
     description:
       'Concealed ceiling dehumidifiers that sit above the false ceiling, duct dry air to each room and drain continuously. GEM, UTC, GEC and HC series.',
     intro:
@@ -40,7 +40,7 @@ export const families: Family[] = [
     name: 'Fresh-air ceiling dehumidifiers',
     singular: 'fresh-air ceiling dehumidifier',
     short: 'Bring in filtered outdoor air and dry it before it reaches the room.',
-    title: 'Fresh air dehumidifier Singapore: filtered, dried outdoor air for sealed rooms',
+    title: 'Fresh air dehumidifier Singapore for sealed rooms',
     description:
       'Fresh-air ceiling dehumidifiers draw in filtered outdoor air and dry it before it enters the home, so ventilation does not add humidity.',
     intro:
@@ -60,7 +60,7 @@ export const families: Family[] = [
     name: 'ERV systems',
     singular: 'ERV system',
     short: 'Balanced supply and exhaust, with energy recovered from the outgoing air.',
-    title: 'ERV Singapore: energy recovery ventilators for homes and buildings',
+    title: 'ERV Singapore: energy recovery ventilators',
     description:
       'Energy recovery ventilators supply fresh air and exhaust stale air in balance, using an enthalpy core to recover cooling and part of the moisture from the exhaust.',
     intro:

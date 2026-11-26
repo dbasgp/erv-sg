@@ -11,10 +11,14 @@ const { app } = Astro.props as { app: CollectionEntry<'applications'> };
 const { Content } = await render(app);
 const fams = app.data.families.map((f) => familyBySlug(f)!);
 const path = `/applications/${app.id}/`;
+// Longest descriptive suffix that keeps the full title (plus " | erv.sg") within 60 characters.
+const appTitle = [': fresh air and humidity control in Singapore', ': fresh air and humidity control', ': humidity control, Singapore', ' in Singapore', '']
+  .map((suffix) => `${app.data.title}${suffix}`)
+  .find((t) => t.length + 9 <= 60) ?? app.data.title;
 ---
 <Base
-  title={`${app.data.title}: fresh air and humidity control in Singapore`}
-  description={app.data.description}
+  title={appTitle}
+  description={`${app.data.description} See the recommended setup and request a quote.`}
   crumbs={[{ name: 'Home', href: '/' }, { name: 'Applications', href: '/applications/' }, { name: app.data.title, href: path }]}
   waText={`Hi, I'm looking at fresh air / dehumidification for a ${app.data.title.toLowerCase()} project (erv.sg).`}
 >

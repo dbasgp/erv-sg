@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 const apps = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
 ---
 <Base
-  title="Applications: condos, landed homes, clinics, schools, labs and more"
+  title="Applications: condos, landed homes, clinics and more"
   description="How fresh air and humidity control apply to Singapore condos, landed homes, clinics, schools, labs, hotels, offices and storage rooms."
   crumbs={[{ name: 'Home', href: '/' }, { name: 'Applications', href: '/applications/' }]}
 >

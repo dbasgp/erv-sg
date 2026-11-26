@@ -6,7 +6,7 @@ const projects = (await getCollection('projects', (p) => import.meta.env.DEV || 
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 <Base
-  title="Projects: fresh air and dehumidification case studies in Singapore"
+  title="Projects: fresh air and dehumidification, Singapore"
   description="Singapore projects using DBA ceiling dehumidifiers, fresh-air dehumidifiers and ERV systems: the problem, what was installed, and the result."
   crumbs={[{ name: 'Home', href: '/' }, { name: 'Projects', href: '/projects/' }]}
 >

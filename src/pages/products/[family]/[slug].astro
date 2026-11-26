@@ -44,7 +44,8 @@ const install = [
 ];
 ---
 <Base
-  title={`${p.model} ${family.singular}`}
+  title={`${p.model} ${family.singular}, Singapore`}
+  noindex={p.model.includes('{{')}
   description={`${p.model}, ${p.series} series. ${p.summary} Specifications, datasheet and quotes for Singapore projects.`}
   ogImage={images[0]}
   ogType="product"
